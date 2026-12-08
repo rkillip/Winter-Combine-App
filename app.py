@@ -305,7 +305,7 @@ def render_combine_session(
 def main():
     init_state()
 
-    st.title("⛳ Launch Monitor Combine Scorer")
+    st.title("⛳ Winter Combines")
 
     with st.sidebar:
         st.header("Settings")
