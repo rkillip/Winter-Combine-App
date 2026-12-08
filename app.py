@@ -5,7 +5,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 st.set_page_config(
-    page_title="Launch Monitor Combine Scorer",
+    page_title="Winter Combines",
     page_icon="⛳",
     layout="wide",
 )
