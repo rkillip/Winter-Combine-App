@@ -146,7 +146,7 @@ def render_combine_session(
     subtitle: str,
     target_sequence: list,
     unit: str,
-    driver_target_yds: float = 260.0,
+    driver_target_yds: float = 290.0,
     fairway_half_width_yds: float = 15.0,
     allow_regenerate: bool = False,
     regen_range: tuple[int, int] = (50, 130),
@@ -314,7 +314,7 @@ def main():
 
         st.divider()
         st.subheader("Driver Benchmark (Full Combine)")
-        default_drv = 238.0 if unit == "Meters" else 260.0
+        default_drv = 265.0 if unit == "Meters" else 290.0
         drv_input = st.number_input(
             f"Target Driver Carry ({unit_short})",
             min_value=100.0,
